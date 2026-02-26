@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Good Morning</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background: linear-gradient(to top, #fff1c1, #ffd6e7);
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+    }
+
+    .flower {
+        font-size: 150px;
+        animation: sway 2s ease-in-out infinite;
+        transform-origin: bottom center;
+    }
+
+    @keyframes sway {
+        0% { transform: rotate(-8deg); }
+        50% { transform: rotate(8deg); }
+        100% { transform: rotate(-8deg); }
+    }
+
+    .text {
+        margin-top: 20px;
+        font-size: 40px;
+        font-weight: bold;
+        color: #ff5e99;
+        animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #ff99cc; }
+        to { text-shadow: 0 0 25px #ff3399; }
+    }
+</style>
+</head>
+<body>
+
+<div class="flower">🌸</div>
+<div class="text">Good Morning🍊</div>
+
+</body>
+</html>
